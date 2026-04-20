@@ -1,0 +1,25 @@
+
+.w-50{
+
+    width:30px;
+}
+
+.h-25{
+
+    height:60px;
+}
+
+.bg-green{ 
+    width:30%;
+    background-color:green;
+      
+}
+.bg-red{ 
+    width:40%;
+    background-color:red; 
+}
+.bg-blue  { 
+    width:30%;
+    background-color:rgb(14, 130, 238); 
+}
+

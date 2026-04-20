@@ -1,0 +1,43 @@
+.parent1,.parent2,.parent3{
+    display:flex;
+
+    width:500px;
+
+}
+
+.parent1,.parent3{
+
+    justify-content: space-between;
+}
+
+.parent2{
+    justify-content: center;
+    align-items: center;
+}
+
+.child{
+    width:100px;
+    height:100px;
+
+
+}
+
+.bg-1{
+    background-color: brown;
+}
+
+.bg-2{
+    background-color: #627744;
+}
+
+.bg-3{
+
+    background-color: #132a13;
+    
+}
+.bg-4{
+    background-color: #99582a;
+}
+.bg-5{
+    background-color:rgb(225, 134, 225);
+}

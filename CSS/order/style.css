@@ -1,0 +1,20 @@
+h1{
+    color:red;
+}
+
+.class{
+    text-decoration: underline;
+}
+
+#id{
+    text-decoration: overline;
+}
+
+p{
+    text-decoration: line-through;
+}
+
+ul li a{
+
+    text-decoration: none;
+}

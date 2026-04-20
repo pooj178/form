@@ -1,0 +1,22 @@
+.parent{
+    background-color: #669bbc;
+    display:flex;
+    height:500px;
+    /* align-items:center;
+    justify-content:space-between; */
+    flex-direction:column;
+}
+.child{
+     width:100px;
+     height:100px;
+     border-radius:10%;
+}
+.bg-1{
+    background-color:#fb8500;
+}
+.bg-2{
+    background-color:#4f772d;
+}
+.bg-3{
+    background-color:#003566;
+}

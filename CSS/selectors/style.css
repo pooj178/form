@@ -1,0 +1,25 @@
+li{
+    color: blueviolet;
+}
+
+
+
+#id-select {
+
+    color: red;
+}
+
+.class-select{
+
+    color:magenta
+}
+.text-underline{
+
+    text-decoration:underline ;
+}
+
+/* for multiple tags you can use , */
+
+h1,h2{
+    color:blue;
+}

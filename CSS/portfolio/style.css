@@ -1,0 +1,77 @@
+body{
+    margin:0px;
+    padding:0px;
+    display:flex;
+    justify-content: center;
+}
+main{
+    width:60%;
+    background-color:#bfa797;
+    padding:5%;
+}
+
+.portfolio-section{
+    display:flex;
+    align-items: center;
+}
+
+.portfolio-image{
+
+    width: 30%;
+}
+.portfolio-text{
+    width: 70%;
+    margin-left: 10%;
+}
+.portfolio-image img{
+     width:250px;
+     height: 350px;
+     object-fit:cover;
+     border:1px black solid;
+     border-radius: 250px;
+     padding: 5px;
+     
+}
+.portfolio-text h1{
+    font-size: 65px;
+}
+.portfolio-text h2{
+    font-size: 45px;
+}
+.portfolio-text p{
+    font-size: 20px;
+}
+.myprofile-section h1{
+    font-size: 90px;
+    text-align: center;
+}
+.edu-work-section,.skill-section{
+    display:flex;
+    align-items: center;
+
+}
+.education-div,.work-div,.skill-div,.exp-div{
+    width:50%;
+}
+.education-div h3,.work-div h3,.skill-div h3{
+    font-size: 20px;
+}
+.education-div p,.work-div p,.exp-div p{
+    font-size:18px;
+    font-weight: bold;
+}
+.skill-div ul{
+     list-style: none;
+     display: flex;
+     margin: block 10px;;
+}
+.skill-div ul li{
+    margin: 0px 10px;
+    font-weight: bold;
+    align-items: center;
+}
+.skill-div ul li span{
+    color: #d7b7a2;
+    font-size: 25px;
+    margin-right: 10px;
+}

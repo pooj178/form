@@ -1,0 +1,14 @@
+.container{
+    width: 80%;
+}
+
+.bg-success{
+     background-color: green;
+}
+.text-white{
+    color: white;
+}
+.mx-auto{
+    margin:0px auto;
+    
+}
